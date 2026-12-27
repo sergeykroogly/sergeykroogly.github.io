@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sergey Kroogly — Мобильные игры и приложения</title>
+    <style>
+        :root {
+            --bg: #1e2022;
+            --card: #2a2d30;
+            --accent: #c86d2d;
+            --text: #f0f2f5;
+            --muted: #9aa0a6;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+            padding: 40px 20px;
+        }
+        .container { max-width: 720px; margin: 0 auto; }
+        header { text-align: center; margin-bottom: 48px; }
+        h1 { font-size: 2rem; margin-bottom: 8px; }
+        .subtitle { color: var(--muted); font-size: 1.1rem; }
+        .card {
+            background: var(--card);
+            border-radius: 12px;
+            padding: 24px;
+            margin-bottom: 20px;
+            border: 1px solid #3b3e42;
+        }
+        .card h2 { font-size: 1.3rem; margin-bottom: 8px; }
+        .card p { color: var(--muted); margin-bottom: 16px; }
+        .btn {
+            display: inline-block;
+            background: var(--accent);
+            color: #fff;
+            text-decoration: none;
+            padding: 10px 20px;
+            border-radius: 8px;
+            font-weight: 600;
+            transition: opacity 0.2s;
+        }
+        .btn:hover { opacity: 0.9; }
+        footer {
+            text-align: center;
+            margin-top: 48px;
+            color: var(--muted);
+            font-size: 0.9rem;
+        }
+        footer a { color: var(--muted); }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Sergey Kroogly</h1>
+            <p class="subtitle">Разработка игр и мобильных приложений для Android</p>
+        </header>
+
+        <main>
+            <div class="card">
+                <h2>Складской Тетрис (Warehouse Tetris)</h2>
+                <p>Аркадная головоломка с физикой коробок. Собирайте ряды на складе и ставьте новые рекорды.</p>
+                <a href="https://rustore.ru" class="btn" target="_blank" rel="noopener">Скачать в RuStore</a>
+            </div>
+
+            <div class="card">
+                <h2>StepSpeedTracker / KrooglyFit</h2>
+                <p>Точный трекер шагов и скорости ходьбы без использования GPS — работает на встроенных датчиках смартфона.</p>
+                <a href="https://rustore.ru" class="btn" target="_blank" rel="noopener">Скачать в RuStore</a>
+            </div>
+        </main>
+
+        <footer>
+            <p>Контакты для связи и поддержки: <a href="mailto:support@kitka.by">support@kitka.by</a></p>
+            <p style="margin-top: 8px;">© 2026 Sergey Kroogly</p>
+        </footer>
+    </div>
+</body>
+</html>
